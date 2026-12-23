@@ -1,0 +1,40 @@
+@define-color background #002934;
+@define-color foreground #F0FDFF;
+@define-color accent #FE6700;
+
+window#waybar {
+    background-color: rgba(0, 41, 52, 0.97);
+    color: @foreground;
+    border-bottom: 1px solid #004B57;
+}
+
+#workspaces button {
+    min-width: 22px;
+    padding: 0 7px;
+    margin: 0 2px;
+    color: #91CED9;
+    background: transparent;
+    border-radius: 0;
+    border-bottom: 2px solid transparent;
+}
+
+#workspaces button.active, #workspaces button.focused {
+    color: @accent;
+    border-bottom-color: @accent;
+}
+
+#workspaces button:hover, #clock:hover, #network:hover, #pulseaudio:hover {
+    color: #FF8D43;
+    background: #003740;
+    box-shadow: none;
+}
+
+#clock, #network, #pulseaudio, #battery, #tray { padding: 0 8px; }
+#workspaces button.urgent, #battery.critical { color: #FF796B; }
+#workspaces button:disabled { color: #72B6C3; opacity: 1; }
+
+tooltip {
+    background: #001D29;
+    color: @foreground;
+    border: 1px solid #004B57;
+}

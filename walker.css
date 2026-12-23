@@ -1,0 +1,44 @@
+.box-wrapper {
+    background: #001D29;
+    color: #E2F7FB;
+    border: 1px solid #004B57;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.input {
+    background: #002934;
+    color: #E2F7FB;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #5295A1;
+    transition: border-color 120ms ease-out;
+    caret-color: #FE6700;
+}
+
+.input:focus, .input:focus-within { border-color: #FE6700; }
+.input placeholder { color: #72B6C3; opacity: 1; }
+.input selection { color: #F0FDFF; background: #003740; }
+
+child .item-box, row .item-box {
+    color: #E2F7FB;
+    padding: 8px 12px;
+    transition: background-color 120ms ease-out, border-color 120ms ease-out;
+    border-left: 3px solid transparent;
+}
+
+child:hover .item-box, row:hover .item-box {
+    background: #003641;
+}
+
+child:selected .item-box, row:selected .item-box {
+    background: #003740;
+    color: #E2F7FB;
+    border-left-color: #FE6700;
+}
+
+.item-subtext {
+    color: #91CED9;
+}
+
+.box-wrapper :disabled { color: #72B6C3; opacity: 1; }
