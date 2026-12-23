@@ -5,7 +5,7 @@ A modern dark theme combining Natural Indigo surfaces with Blaze Orange accents,
 ![Illustrated Blaze Indigo desktop with the Afterglow wallpaper, Neovim and a terminal](preview.png)
 
 **Omarchy 4.6.2 · Hyprland 0.57.2**  
-Two original 3200 × 1800 wallpapers are included. Afterglow layers mountain silhouettes against a setting sun. Tidal uses fine indigo contours.
+[Horizon](backgrounds/horizon.png) traces a single orange rim across indigo glass ridges. It is upscaled to 3840 × 2160. [Afterglow](backgrounds/afterglow.png) and [Tidal](backgrounds/tidal.png) are 3200 × 1800.
 
 ## Install the full theme
 
@@ -32,7 +32,7 @@ Omarchy 4.6.2 filters Lua and terminal profiles from Git-installed themes. This 
 ## Desktop integration
 
 - The native bar, launcher, notifications and lock screen use `shell.toml`. Standalone Waybar, Walker, Mako and Hyprlock profiles are optional and require separate application configuration.
-- Omarchy discovers both wallpapers in `backgrounds/`. Use the background picker to change them. Hyprland uses a solid #001D29 fallback before wallpaper startup.
+- Omarchy discovers all three wallpapers in `backgrounds/`. Use the background picker to change them. Hyprland uses a solid #001D29 fallback before wallpaper startup.
 - The theme preserves Omarchy animation and window rules. Enable Glassy windows for translucent application surfaces. Omarchy performance settings and user overrides can supersede blur settings.
 - Dark mode selects Adwaita-dark and Adwaita GTK icons. Omarchy colors supported icon sets separately. The optional `gtk.css` can be imported manually. It is independent of the native theme switcher.
 - The requested translucent inactive border and dark red failure ring are intentionally low contrast. The lock screen includes readable error text. ANSI black is intended for fills.
